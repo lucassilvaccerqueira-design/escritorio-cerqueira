@@ -166,3 +166,25 @@ footer .footer-links a:hover { border-color: var(--on-brand); }
   .article-nav .next { text-align: left; }
   .prose p, .prose li { font-size: 18px; }
 }
+
+/* Faixa de contatos no topo */
+.topbar { background: var(--brand-deep); position: relative; z-index: 1; font-family: var(--display); font-size: 13px; }
+.topbar .wrap { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 8px 32px; padding-top: 9px; padding-bottom: 9px; }
+.topbar a { display: inline-flex; align-items: center; gap: 8px; opacity: .9; transition: opacity .2s; }
+.topbar a:hover { opacity: 1; }
+.topbar a:hover span { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.topbar svg { width: 16px; height: 16px; flex: none; }
+.topbar small { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; opacity: .7; margin-right: 4px; }
+
+/* Botões de contato na abertura */
+.hero-contact { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 40px; position: relative; }
+.btn { display: inline-block; font-family: var(--display); font-weight: 600; font-size: 14px; letter-spacing: .04em; padding: 13px 24px; background: var(--on-brand); color: var(--brand-deep); border: 1px solid var(--on-brand); transition: background .2s, color .2s; }
+.btn:hover { background: transparent; color: var(--on-brand); }
+.btn-outline { background: transparent; color: var(--on-brand); border-color: rgba(244, 246, 244, .55); }
+.btn-outline:hover { background: var(--on-brand); color: var(--brand-deep); border-color: var(--on-brand); }
+
+@media (max-width: 560px) {
+  .topbar .wrap { justify-content: flex-start; flex-direction: column; gap: 6px; }
+  .topbar small { display: none; }
+  .hero-contact { margin-top: 32px; }
+}
